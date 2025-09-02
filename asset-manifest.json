@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reduxtodo/static/css/main.f41a3e47.css",
+    "main.js": "/reduxtodo/static/js/main.6f84fa11.js",
+    "static/js/787.63e47474.chunk.js": "/reduxtodo/static/js/787.63e47474.chunk.js",
+    "index.html": "/reduxtodo/index.html",
+    "main.f41a3e47.css.map": "/reduxtodo/static/css/main.f41a3e47.css.map",
+    "main.6f84fa11.js.map": "/reduxtodo/static/js/main.6f84fa11.js.map",
+    "787.63e47474.chunk.js.map": "/reduxtodo/static/js/787.63e47474.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f41a3e47.css",
+    "static/js/main.6f84fa11.js"
+  ]
+}
